@@ -44,7 +44,7 @@ from telegram.ext import (
 # ============================================================
 # CONFIG
 # ============================================================
-BOT_TOKEN = "8779527730:AAGmBDVnHcnwPCnWZf6Nv2FDG_Rq57aYjbM"
+BOT_TOKEN = "9037394145:AAHrkAwQ9Wpp7m-Y6ME6t02E23OKUuloRCc"
 ADMIN_IDS = [8954471152]
 BOT_NAME = "ASTRA X OTP"
 
